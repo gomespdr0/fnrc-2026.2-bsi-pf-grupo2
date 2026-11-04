@@ -64,9 +64,3 @@ O detalhamento dos IPs de cada VM está em [`docs/enderecamento.md`](docs/endere
 - `configs/` — arquivos Netplan e `/etc/hosts` de cada VM
 - `scripts/` — criação de usuários e validação da rede
 - `evidencias/` — saídas e capturas dos testes de `ping`, `ssh` e validação
-
-## Referências
-
-- KUROSE, J. F.; ROSS, K. W. *Redes de Computadores e a Internet*. 8. ed. Pearson, 2022.
-- LACROIX, J. *Mastering Ubuntu Server*. 4. ed. Packt, 2023.
-- SOYINKA, W. *Linux Administration: A Beginner's Guide*. 8. ed. McGraw-Hill, 2020.
