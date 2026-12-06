@@ -40,16 +40,16 @@ O Grupo 2 usa `192.168.26.(16 × 2)/28`, ou seja, `192.168.26.32/28`.
 
 Domínio: `grupo2.bsi-26-2.maceio.lab`. Hostname: `g2-pcY-vmZ`.
 
-| VM | PC | Hostname | Interface / modo | IP / máscara | FQDN |
-|:--:|:--:|:--|:--|:--|:--|
-| VM1 | PC1 | g2-pc1-vm1 | enp0s3 · Bridge | 192.168.26.33/28 | g2-pc1-vm1.grupo2.bsi-26-2.maceio.lab |
-| VM2 | PC1 | g2-pc1-vm2 | enp0s3 · Bridge | 192.168.26.34/28 | g2-pc1-vm2.grupo2.bsi-26-2.maceio.lab |
-| VM3 | PC2 | g2-pc2-vm1 | enp0s3 · Bridge | 192.168.26.35/28 | g2-pc2-vm1.grupo2.bsi-26-2.maceio.lab |
-| VM4 | PC2 | g2-pc2-vm2 | enp0s3 · Bridge | 192.168.26.36/28 | g2-pc2-vm2.grupo2.bsi-26-2.maceio.lab |
-| VM5 | PC3 | g2-pc3-vm1 | enp0s3 · Bridge | 192.168.26.37/28 | g2-pc3-vm1.grupo2.bsi-26-2.maceio.lab |
-| VM6 | PC3 | g2-pc3-vm2 | enp0s3 · Bridge | 192.168.26.38/28 | g2-pc3-vm2.grupo2.bsi-26-2.maceio.lab |
-| VM7 | PC4 | g2-pc4-vm1 | enp0s3 · Bridge | 192.168.26.39/28 | g2-pc4-vm1.grupo2.bsi-26-2.maceio.lab |
-| VM8 | PC4 | g2-pc4-vm2 | enp0s3 · Bridge | 192.168.26.40/28 | g2-pc4-vm2.grupo2.bsi-26-2.maceio.lab |
+| VM | PC | Responsável | Hostname | Interface / modo | IP / máscara | FQDN |
+|:--:|:--:|:--|:--|:--|:--|:--|
+| VM1 | PC1 | Caio Vinícius | g2-pc1-vm1 | enp0s3 · Bridge | 192.168.26.33/28 | g2-pc1-vm1.grupo2.bsi-26-2.maceio.lab |
+| VM2 | PC1 | Caio Vinícius | g2-pc1-vm2 | enp0s3 · Bridge | 192.168.26.34/28 | g2-pc1-vm2.grupo2.bsi-26-2.maceio.lab |
+| VM3 | PC2 | Marcos Antonio | g2-pc2-vm1 | enp0s3 · Bridge | 192.168.26.35/28 | g2-pc2-vm1.grupo2.bsi-26-2.maceio.lab |
+| VM4 | PC2 | Marcos Antonio | g2-pc2-vm2 | enp0s3 · Bridge | 192.168.26.36/28 | g2-pc2-vm2.grupo2.bsi-26-2.maceio.lab |
+| VM5 | PC3 | Pedro Gomes | g2-pc3-vm1 | enp0s3 · Bridge | 192.168.26.37/28 | g2-pc3-vm1.grupo2.bsi-26-2.maceio.lab |
+| VM6 | PC3 | Pedro Gomes | g2-pc3-vm2 | enp0s3 · Bridge | 192.168.26.38/28 | g2-pc3-vm2.grupo2.bsi-26-2.maceio.lab |
+| VM7 | PC4 | Wagner Leandro | g2-pc4-vm1 | enp0s3 · Bridge | 192.168.26.39/28 | g2-pc4-vm1.grupo2.bsi-26-2.maceio.lab |
+| VM8 | PC4 | Wagner Leandro | g2-pc4-vm2 | enp0s3 · Bridge | 192.168.26.40/28 | g2-pc4-vm2.grupo2.bsi-26-2.maceio.lab |
 
 ## 4. Bloco do `/etc/hosts` (igual nas 8 VMs)
 
