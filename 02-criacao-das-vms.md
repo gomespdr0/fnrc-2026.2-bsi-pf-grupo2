@@ -167,7 +167,26 @@ USUARIOS=( "caio.vinicius" "marcos.antonio" "pedro.gomes" "wagner.leandro" )
 ![Verificação da VM base: sistema, disco, memória, initramfs, SSH, pacotes e script](imagens/vm-base_verificacao.png)
 
 - [x] VM base instalada, com LVM, OpenSSH, 512 MB, pacotes e script
-- [ ] Limpeza e exportação do `.ova` (Roteiro 07)
+- [x] Limpeza e exportação do `.ova` (Roteiro 07)
+
+**Limpeza e exportação (Roteiro 07, seções 3 a 7.1):**
+
+| Etapa                                                       | Resultado                                                                    |
+| ----------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| Uso do `/` antes da limpeza                                 | 3,4 GB                                                                       |
+| Limpeza (cache, logs, firmware, headers genéricos, `fwupd`) | 2,2 GB                                                                       |
+| Snaps                                                       | mantidos (a remoção do `snapd` levaria o metapacote `ubuntu-server-minimal`) |
+| `.vdi` antes da compactação                                 | 6,8 GB                                                                       |
+| `.vdi` depois do `dd` de zeros e do `--compact`             | 2,8 GB                                                                       |
+| `ubuntu-base.ova` (OVF 2.0, MACs removidos)                 | **799 MB**                                                                   |
+
+```text
+$ sha256sum ubuntu-base.ova
+9dce3347dca352fe4623a51a6e6b9be1ac9824a4af621f1ea926475587894d8c  ubuntu-base.ova
+```
+
+Cada integrante confere o hash depois de copiar o arquivo (no Windows:
+`Get-FileHash .\ubuntu-base.ova -Algorithm SHA256`).
 
 ### 6.2 Importação e clones nos PCs
 
