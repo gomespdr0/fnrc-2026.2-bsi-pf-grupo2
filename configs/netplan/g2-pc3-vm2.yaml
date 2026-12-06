@@ -1,0 +1,10 @@
+# Netplan da VM g2-pc3-vm2 (Grupo 2) - destino: /etc/netplan/00-installer-config.yaml
+# Rede do grupo sem gateway: sem 'routes' e sem 'nameservers'.
+network:
+  version: 2
+  renderer: networkd
+  ethernets:
+    enp0s3:
+      dhcp4: false
+      addresses:
+        - 192.168.26.38/28
