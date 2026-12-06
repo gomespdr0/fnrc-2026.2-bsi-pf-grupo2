@@ -49,6 +49,6 @@ drwxr-x--- 2 pedro.gomes    pedro.gomes    4096 Dec  6 14:51 pedro.gomes
 drwxr-x--- 2 wagner.leandro wagner.leandro 4096 Dec  6 14:51 wagner.leandro
 ```
 
-![Criação dos usuários e conferência com getent e ls -l /home](imagens/criacao_usuarios.png)
+![Criação dos usuários e conferência com getent e ls -l /home](imagens/vm-base_usuarios.png)
 
-- [x] `imagens/criacao_usuarios.png`: usuários criados, shell `/bin/bash`, UIDs 1001 a 1004 e diretórios em `/home`
+- [x] `imagens/vm-base_usuarios.png`: usuários criados, shell `/bin/bash`, UIDs 1001 a 1004 e diretórios em `/home`
