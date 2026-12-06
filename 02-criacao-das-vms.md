@@ -88,6 +88,8 @@ cpus=1
 nic1="nat"
 ```
 
+![Configuração da VM base no VirtualBox (VBoxManage no hospedeiro)](imagens/vm-base_virtualbox.png)
+
 **Sistema e hostname:**
 
 ```text
@@ -121,8 +123,6 @@ Filesystem                         Size  Used Avail Use% Mounted on
 A `sda1` (1 MB) é a _BIOS grub spacer_, criada automaticamente pelo instalador em VMs
 com firmware BIOS.
 
-![Particionamento no instalador](imagens/vm-base_particionamento.png)
-
 **Memória (512 MB) e initramfs reduzido:**
 
 ```text
@@ -138,10 +138,6 @@ $ ls -lh /boot/initrd.img-*
 -rw-r--r-- 1 root root 50M Nov 29 19:45 /boot/initrd.img-5.15.0-204-generic
 ```
 
-![free -h com 512 MB](imagens/vm-base_free-512mb.png)
-
-![initramfs antes (109M) e depois (50M)](imagens/vm-base_initramfs.png)
-
 **OpenSSH Server:**
 
 ```text
@@ -152,8 +148,6 @@ $ ss -tln | grep ':22 '
 LISTEN 0      128          0.0.0.0:22        0.0.0.0:*
 LISTEN 0      128             [::]:22           [::]:*
 ```
-
-![SSH na VM base](imagens/vm-base_lsblk-ssh.png)
 
 **Pacotes e script de validação:**
 
@@ -170,7 +164,7 @@ GRUPO=2                       # número do grupo
 USUARIOS=( "caio.vinicius" "marcos.antonio" "pedro.gomes" "wagner.leandro" )
 ```
 
-![Pacotes e script de validação](imagens/vm-base_pacotes-script.png)
+![Verificação da VM base: sistema, disco, memória, initramfs, SSH, pacotes e script](imagens/vm-base_verificacao.png)
 
 - [x] VM base instalada, com LVM, OpenSSH, 512 MB, pacotes e script
 - [ ] Limpeza e exportação do `.ova` (Roteiro 07)
