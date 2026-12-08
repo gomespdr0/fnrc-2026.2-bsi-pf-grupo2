@@ -51,8 +51,28 @@ Esperado: `192.168.26.33/28` na `enp0s3` e a rota `192.168.26.32/28 dev enp0s3`.
 
 ## 4. Evidências
 
-> Pendente: colar as saídas e inserir as capturas de cada VM.
+> A configuração das 8 VMs foi conferida ao vivo pelo professor no laboratório.
+> Da sessão ficou salvo apenas o log do script de validação da `g2-pc3-vm2`
+> ([`validacao/validacao-g2-pc3-vm2.txt`](validacao/validacao-g2-pc3-vm2.txt));
+> não há capturas das demais VMs nem do VirtualBox.
 
-- [ ] Configuração do adaptador no VirtualBox: `imagens/pc1_virtualbox_bridge.png`
-- [ ] `ip -4 addr show enp0s3`: `imagens/g2-pc1-vm1_ip_addr.png`
-- [ ] `ip route`: `imagens/g2-pc1-vm1_ip_route.png`
+Trecho do log da `g2-pc3-vm2` (seção 1, rede):
+
+```text
+→ 1. Configuração de rede (enp0s3)
+[PASSOU] Interface enp0s3 está UP
+[PASSOU] Endereço 192.168.26.38 pertence ao Grupo 2 (esperado para g2-pc3-vm2)
+[PASSOU] Máscara /28
+[PASSOU] Apenas um endereço IPv4 em enp0s3
+[PASSOU] Netplan com dhcp4 desativado (IP estático)
+[PASSOU] Endereço 192.168.26.38/28 declarado no Netplan
+[INFO]   Sem rota padrão (esperado: a rede do grupo não tem gateway)
+```
+
+No mesmo log, a `g2-pc3-vm2` alcança por ping as outras 7 VMs, inclusive as dos
+PCs 1, 2 e 4, o que só acontece com as placas em Bridge na mesma rede física
+(ver [06-testes.md](06-testes.md)).
+
+- [x] IP estático, máscara `/28` e ausência de gateway: log da `g2-pc3-vm2`
+- [ ] Configuração do adaptador no VirtualBox: sem captura salva
+- [ ] `ip -4 addr show enp0s3` e `ip route` das demais VMs: sem registro salvo

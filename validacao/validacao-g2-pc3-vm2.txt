@@ -1,0 +1,90 @@
+===============================================================
+ Validação do Projeto Final FNRC 2026.02 — Grupo 2
+ Domínio esperado: grupo2.bsi-26-2.maceio.lab
+ Data/hora: 08/12/2026 00:20:58
+ Hostname:  g2-pc3-vm2.grupo2.bsi-26-2.maceio.lab
+===============================================================
+
+→ 1. Configuração de rede (enp0s3)
+[PASSOU] Interface enp0s3 está UP
+[PASSOU] Endereço 192.168.26.38 pertence ao Grupo 2 (esperado para g2-pc3-vm2)
+[PASSOU] Máscara /28
+[PASSOU] Apenas um endereço IPv4 em enp0s3
+[PASSOU] Netplan com dhcp4 desativado (IP estático)
+[PASSOU] Endereço 192.168.26.38/28 declarado no Netplan
+[INFO]   Sem rota padrão (esperado: a rede do grupo não tem gateway)
+
+→ 2. Hostname
+[PASSOU] Hostname é o FQDN g2-pc3-vm2.grupo2.bsi-26-2.maceio.lab
+[PASSOU] /etc/hostname contém g2-pc3-vm2.grupo2.bsi-26-2.maceio.lab
+
+→ 3. /etc/hosts e resolução de nomes
+[PASSOU] Linha 127.0.1.1 aponta para g2-pc3-vm2.grupo2.bsi-26-2.maceio.lab
+[PASSOU] /etc/hosts: 192.168.26.33  g2-pc1-vm1.grupo2.bsi-26-2.maceio.lab  g2-pc1-vm1
+[PASSOU] getent hosts g2-pc1-vm1 -> 192.168.26.33
+[PASSOU] getent hosts g2-pc1-vm1.grupo2.bsi-26-2.maceio.lab -> 192.168.26.33
+[PASSOU] /etc/hosts: 192.168.26.34  g2-pc1-vm2.grupo2.bsi-26-2.maceio.lab  g2-pc1-vm2
+[PASSOU] getent hosts g2-pc1-vm2 -> 192.168.26.34
+[PASSOU] getent hosts g2-pc1-vm2.grupo2.bsi-26-2.maceio.lab -> 192.168.26.34
+[PASSOU] /etc/hosts: 192.168.26.35  g2-pc2-vm1.grupo2.bsi-26-2.maceio.lab  g2-pc2-vm1
+[PASSOU] getent hosts g2-pc2-vm1 -> 192.168.26.35
+[PASSOU] getent hosts g2-pc2-vm1.grupo2.bsi-26-2.maceio.lab -> 192.168.26.35
+[PASSOU] /etc/hosts: 192.168.26.36  g2-pc2-vm2.grupo2.bsi-26-2.maceio.lab  g2-pc2-vm2
+[PASSOU] getent hosts g2-pc2-vm2 -> 192.168.26.36
+[PASSOU] getent hosts g2-pc2-vm2.grupo2.bsi-26-2.maceio.lab -> 192.168.26.36
+[PASSOU] /etc/hosts: 192.168.26.37  g2-pc3-vm1.grupo2.bsi-26-2.maceio.lab  g2-pc3-vm1
+[PASSOU] getent hosts g2-pc3-vm1 -> 192.168.26.37
+[PASSOU] getent hosts g2-pc3-vm1.grupo2.bsi-26-2.maceio.lab -> 192.168.26.37
+[PASSOU] /etc/hosts: 192.168.26.38  g2-pc3-vm2.grupo2.bsi-26-2.maceio.lab  g2-pc3-vm2
+[PASSOU] getent hosts g2-pc3-vm2 -> 127.0.1.1
+[PASSOU] getent hosts g2-pc3-vm2.grupo2.bsi-26-2.maceio.lab -> 127.0.1.1
+[PASSOU] /etc/hosts: 192.168.26.39  g2-pc4-vm1.grupo2.bsi-26-2.maceio.lab  g2-pc4-vm1
+[PASSOU] getent hosts g2-pc4-vm1 -> 192.168.26.39
+[PASSOU] getent hosts g2-pc4-vm1.grupo2.bsi-26-2.maceio.lab -> 192.168.26.39
+[PASSOU] /etc/hosts: 192.168.26.40  g2-pc4-vm2.grupo2.bsi-26-2.maceio.lab  g2-pc4-vm2
+[PASSOU] getent hosts g2-pc4-vm2 -> 192.168.26.40
+[PASSOU] getent hosts g2-pc4-vm2.grupo2.bsi-26-2.maceio.lab -> 192.168.26.40
+
+→ 4. Usuários
+[PASSOU] Usuário 'administrador' existe
+[PASSOU] Diretório /home/administrador existe
+[PASSOU] Shell de 'administrador' é /bin/bash
+[PASSOU] Usuário 'caio.vinicius' existe
+[PASSOU] Diretório /home/caio.vinicius existe
+[PASSOU] Shell de 'caio.vinicius' é /bin/bash
+[PASSOU] Usuário 'marcos.antonio' existe
+[PASSOU] Diretório /home/marcos.antonio existe
+[PASSOU] Shell de 'marcos.antonio' é /bin/bash
+[PASSOU] Usuário 'pedro.gomes' existe
+[PASSOU] Diretório /home/pedro.gomes existe
+[PASSOU] Shell de 'pedro.gomes' é /bin/bash
+[PASSOU] Usuário 'wagner.leandro' existe
+[PASSOU] Diretório /home/wagner.leandro existe
+[PASSOU] Shell de 'wagner.leandro' é /bin/bash
+
+→ 5. Serviço SSH
+[PASSOU] Serviço SSH ativo
+[PASSOU] Porta 22/TCP em escuta
+
+→ 6. Conectividade com as VMs do grupo
+[PASSOU] ping g2-pc1-vm1 (192.168.26.33) respondeu
+[PASSOU] SSH (porta 22) acessível em g2-pc1-vm1
+[PASSOU] ping g2-pc1-vm2 (192.168.26.34) respondeu
+[PASSOU] SSH (porta 22) acessível em g2-pc1-vm2
+[PASSOU] ping g2-pc2-vm1 (192.168.26.35) respondeu
+[PASSOU] SSH (porta 22) acessível em g2-pc2-vm1
+[PASSOU] ping g2-pc2-vm2 (192.168.26.36) respondeu
+[PASSOU] SSH (porta 22) acessível em g2-pc2-vm2
+[PASSOU] ping g2-pc3-vm1 (192.168.26.37) respondeu
+[PASSOU] SSH (porta 22) acessível em g2-pc3-vm1
+[PASSOU] ping g2-pc4-vm1 (192.168.26.39) respondeu
+[PASSOU] SSH (porta 22) acessível em g2-pc4-vm1
+[PASSOU] ping g2-pc4-vm2 (192.168.26.40) respondeu
+[PASSOU] SSH (porta 22) acessível em g2-pc4-vm2
+
+===============================================================
+ RESUMO — g2-pc3-vm2.grupo2.bsi-26-2.maceio.lab (192.168.26.38)
+   Passou: 64   Falhou: 0   Avisos: 0
+   Aproveitamento: 100%
+   Resultado: VM configurada corretamente
+===============================================================

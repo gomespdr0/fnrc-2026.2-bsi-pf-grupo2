@@ -48,8 +48,31 @@ cat /etc/machine-id
 
 ## 5. Evidências
 
-> Pendente: colar as saídas e inserir as capturas.
+> A configuração das 8 VMs foi conferida ao vivo pelo professor no laboratório.
+> Da sessão ficou salvo apenas o log do script de validação da `g2-pc3-vm2`
+> ([`validacao/validacao-g2-pc3-vm2.txt`](validacao/validacao-g2-pc3-vm2.txt)).
 
-- [ ] `hostname` e `cat /etc/hostname`: `imagens/g2-pc1-vm1_hostname.png`
-- [ ] `cat /etc/hosts`: `imagens/g2-pc1-vm1_hosts.png`
-- [ ] `cat /etc/machine-id` nas 8 VMs, todos diferentes
+Trecho do log da `g2-pc3-vm2` (seções 2 e 3):
+
+```text
+→ 2. Hostname
+[PASSOU] Hostname é o FQDN g2-pc3-vm2.grupo2.bsi-26-2.maceio.lab
+[PASSOU] /etc/hostname contém g2-pc3-vm2.grupo2.bsi-26-2.maceio.lab
+
+→ 3. /etc/hosts e resolução de nomes
+[PASSOU] Linha 127.0.1.1 aponta para g2-pc3-vm2.grupo2.bsi-26-2.maceio.lab
+[PASSOU] /etc/hosts: 192.168.26.33  g2-pc1-vm1.grupo2.bsi-26-2.maceio.lab  g2-pc1-vm1
+[PASSOU] getent hosts g2-pc1-vm1 -> 192.168.26.33
+[PASSOU] getent hosts g2-pc1-vm1.grupo2.bsi-26-2.maceio.lab -> 192.168.26.33
+...
+[PASSOU] /etc/hosts: 192.168.26.40  g2-pc4-vm2.grupo2.bsi-26-2.maceio.lab  g2-pc4-vm2
+[PASSOU] getent hosts g2-pc4-vm2 -> 192.168.26.40
+[PASSOU] getent hosts g2-pc4-vm2.grupo2.bsi-26-2.maceio.lab -> 192.168.26.40
+```
+
+As 8 entradas do `/etc/hosts` e a resolução pelo apelido e pelo FQDN passaram;
+a saída completa está no log.
+
+- [x] Hostname, `/etc/hostname` e `/etc/hosts`: log da `g2-pc3-vm2`
+- [ ] Mesmas conferências nas demais VMs: sem registro salvo
+- [ ] `cat /etc/machine-id` nas 8 VMs, todos diferentes: sem registro salvo
