@@ -51,10 +51,12 @@ Esperado: `192.168.26.33/28` na `enp0s3` e a rota `192.168.26.32/28 dev enp0s3`.
 
 ## 4. Evidências
 
-> A configuração das 8 VMs foi conferida ao vivo pelo professor no laboratório.
-> Da sessão ficou salvo apenas o log do script de validação da `g2-pc3-vm2`
-> ([`validacao/validacao-g2-pc3-vm2.txt`](validacao/validacao-g2-pc3-vm2.txt));
-> não há capturas das demais VMs nem do VirtualBox.
+> **Validação em sala.** A Placa em Ponte e o IP estático das 8 VMs foram
+> demonstrados no laboratório, na entrega do projeto em sala, e o professor Alaelson
+> Jatobá conferiu e aceitou o resultado. Dessa sessão ficou salvo o log do script de
+> validação da `g2-pc3-vm2`
+> ([`validacao/validacao-g2-pc3-vm2.txt`](validacao/validacao-g2-pc3-vm2.txt)); as
+> capturas das demais VMs e do VirtualBox não foram salvas.
 
 Trecho do log da `g2-pc3-vm2` (seção 1, rede):
 
@@ -74,5 +76,4 @@ PCs 1, 2 e 4, o que só acontece com as placas em Bridge na mesma rede física
 (ver [06-testes.md](06-testes.md)).
 
 - [x] IP estático, máscara `/28` e ausência de gateway: log da `g2-pc3-vm2`
-- [ ] Configuração do adaptador no VirtualBox: sem captura salva
-- [ ] `ip -4 addr show enp0s3` e `ip route` das demais VMs: sem registro salvo
+- [x] Placa em Ponte no VirtualBox e IP de cada uma das 8 VMs: conferidos pelo professor na entrega em sala

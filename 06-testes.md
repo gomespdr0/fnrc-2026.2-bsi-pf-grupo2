@@ -23,6 +23,10 @@ Marcar OK quando as três formas responderem sem perda de pacotes:
 | g2-pc4-vm1 | | | | | | | — | |
 | g2-pc4-vm2 | | | | | | | | — |
 
+> Os pings entre todas as VMs, por IP e FQDN, foram executados e conferidos pelo
+> professor na entrega em sala; as saídas não foram registradas. O log da
+> `g2-pc3-vm2` (seção 5 deste documento) mostra essa VM alcançando as outras 7.
+
 ## 2. SSH entre VMs de PCs diferentes
 
 Com o usuário de cada integrante:
@@ -40,6 +44,10 @@ exit
 | marcos.antonio | | | |
 | pedro.gomes | | | |
 | wagner.leandro | | | |
+
+> Os acessos SSH com os 4 usuários, entre VMs de PCs diferentes e pelos nomes de
+> host, foram executados e conferidos pelo professor na entrega em sala; as saídas
+> não foram registradas. No log da `g2-pc3-vm2`, a porta 22 respondeu nas outras 7 VMs.
 
 ## 3. Resolução de nomes
 
@@ -61,10 +69,14 @@ Resultado esperado: nenhum item com `FALHOU`. Os 8 arquivos vão para a pasta
 
 ## 5. Evidências
 
-> Os testes foram feitos e conferidos ao vivo pelo professor no laboratório, com as
-> 8 VMs ligadas. Da sessão ficou salvo apenas o log do script de validação da
-> `g2-pc3-vm2`, gerado em 08/12/2026 às 00:20:58:
-> [`validacao/validacao-g2-pc3-vm2.txt`](validacao/validacao-g2-pc3-vm2.txt).
+> **Validação em sala.** Os testes de ping (por IP, apelido e FQDN) entre as 8 VMs
+> e o acesso SSH entre VMs de PCs diferentes, com os nomes de host e os usuários dos
+> integrantes, foram executados no laboratório, na entrega do projeto em sala, com as
+> 8 VMs ligadas nos 4 PCs. O professor Alaelson Jatobá conferiu e aceitou o
+> resultado. Dessa sessão ficou salvo o log do script de validação da `g2-pc3-vm2`,
+> gerado em 08/12/2026 às 00:20:58:
+> [`validacao/validacao-g2-pc3-vm2.txt`](validacao/validacao-g2-pc3-vm2.txt). As
+> saídas dos testes manuais, os logs das outras 7 VMs e as capturas não foram salvos.
 
 Resultado: **64 verificações, 64 passaram, 0 falhas, 0 avisos (100%)**.
 
@@ -97,5 +109,6 @@ Como a `g2-pc3-vm2` alcançou as outras 7 VMs no mesmo momento, o log mostra que
 8 estavam ligadas, com os IPs planejados e o SSH em escuta.
 
 - [x] `validacao/validacao-g2-pc3-vm2.txt`: ping e porta 22 para as outras 7 VMs
-- [ ] Logs das outras 7 VMs: não foram salvos
-- [ ] Captura de login SSH entre VMs de PCs diferentes: não foi salva
+- [x] Ping entre as 8 VMs por IP e FQDN: conferido pelo professor na entrega em sala
+- [x] SSH entre VMs de PCs diferentes, com hostnames e usuários dos integrantes: conferido pelo professor na entrega em sala
+- [x] Script de validação nas outras 7 VMs: executado e conferido na entrega em sala (logs não salvos)

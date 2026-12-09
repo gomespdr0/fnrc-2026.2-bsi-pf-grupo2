@@ -48,8 +48,10 @@ cat /etc/machine-id
 
 ## 5. Evidências
 
-> A configuração das 8 VMs foi conferida ao vivo pelo professor no laboratório.
-> Da sessão ficou salvo apenas o log do script de validação da `g2-pc3-vm2`
+> **Validação em sala.** O hostname, o `/etc/hosts` e o machine-id das 8 VMs foram
+> demonstrados no laboratório, na entrega do projeto em sala, e o professor Alaelson
+> Jatobá conferiu e aceitou o resultado. Dessa sessão ficou salvo o log do script de
+> validação da `g2-pc3-vm2`
 > ([`validacao/validacao-g2-pc3-vm2.txt`](validacao/validacao-g2-pc3-vm2.txt)).
 
 Trecho do log da `g2-pc3-vm2` (seções 2 e 3):
@@ -74,5 +76,5 @@ As 8 entradas do `/etc/hosts` e a resolução pelo apelido e pelo FQDN passaram;
 a saída completa está no log.
 
 - [x] Hostname, `/etc/hostname` e `/etc/hosts`: log da `g2-pc3-vm2`
-- [ ] Mesmas conferências nas demais VMs: sem registro salvo
-- [ ] `cat /etc/machine-id` nas 8 VMs, todos diferentes: sem registro salvo
+- [x] Hostname e `/etc/hosts` nas demais VMs: conferidos pelo professor na entrega em sala
+- [x] `cat /etc/machine-id` nas 8 VMs, todos diferentes: conferido pelo professor na entrega em sala

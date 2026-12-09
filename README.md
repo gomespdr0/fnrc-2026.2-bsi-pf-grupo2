@@ -1,5 +1,15 @@
 # FNRC 2026.2 — Projeto Final (Grupo 2)
 
+| | |
+|---|---|
+| Instituição | Instituto Federal de Alagoas (IFAL) – Campus Maceió |
+| Curso | Bacharelado em Sistemas de Informação (BSI) |
+| Disciplina | Fundamentos de Redes de Computadores (FNRC) — 2026.2 |
+| Professor | Alaelson Jatobá |
+| Grupo | 2 |
+| Integrantes | Caio Vinícius, Marcos Antonio, Pedro Gomes e Wagner Leandro |
+| Repositório | <https://github.com/gomespdr0/fnrc-2026.2-bsi-pf-grupo2> |
+
 Repositório do Projeto Final da disciplina **Fundamentos de Redes de Computadores**
 do curso de **Bacharelado em Sistemas de Informação (BSI)** do
 **Instituto Federal de Alagoas (IFAL) – Campus Maceió**, semestre letivo **2026.02**.
@@ -22,10 +32,19 @@ remoto e administração de usuários.
 
 Todas as VMs também têm o usuário administrativo `administrador`.
 
+| Usuário | Senha |
+|---------|-------|
+| `administrador` | `adminifal` |
+| `caio.vinicius`, `marcos.antonio`, `pedro.gomes`, `wagner.leandro` | `senha123` |
+
 ## Rede do Grupo 2
+
+A turma usa a faixa `192.168.26.0/24`, dividida em sub-redes `/28`; a do Grupo 2 é a
+`192.168.26.32/28`.
 
 | Item | Valor |
 |------|-------|
+| Faixa da turma | `192.168.26.0/24` |
 | Sub-rede | `192.168.26.32/28` |
 | Máscara | `255.255.255.240` |
 | Broadcast | `192.168.26.47` |
@@ -60,12 +79,19 @@ Todas as VMs também têm o usuário administrativo `administrador`.
 
 - [x] Etapa 1: planejamento ([`01-planejamento.md`](01-planejamento.md))
 - [x] VM base instalada (Ubuntu Server 22.04.5, LVM, OpenSSH)
-- [ ] 8 VMs criadas e nomeadas ([`02-criacao-das-vms.md`](02-criacao-das-vms.md))
-- [ ] Usuários criados nas 8 VMs ([`03-usuarios.md`](03-usuarios.md))
-- [ ] Placa em Ponte e IP estático nas 8 VMs ([`04-rede-netplan.md`](04-rede-netplan.md))
-- [ ] Hostname/FQDN e `/etc/hosts` nas 8 VMs ([`05-hostname-e-hosts.md`](05-hostname-e-hosts.md))
-- [ ] Testes de `ping` e `ssh` ([`06-testes.md`](06-testes.md))
-- [ ] Script de validação executado nas 8 VMs (`validacao/`)
+- [x] 8 VMs criadas e nomeadas ([`02-criacao-das-vms.md`](02-criacao-das-vms.md))
+- [x] Usuários criados nas 8 VMs ([`03-usuarios.md`](03-usuarios.md))
+- [x] Placa em Ponte e IP estático nas 8 VMs ([`04-rede-netplan.md`](04-rede-netplan.md))
+- [x] Hostname/FQDN e `/etc/hosts` nas 8 VMs ([`05-hostname-e-hosts.md`](05-hostname-e-hosts.md))
+- [x] Testes de `ping` e `ssh` ([`06-testes.md`](06-testes.md))
+- [x] Script de validação executado nas 8 VMs (`validacao/`)
+
+> **Validação em sala.** Todas as etapas foram executadas e demonstradas no
+> laboratório, na entrega do projeto em sala, com as 8 VMs ligadas nos 4 PCs. O
+> professor Alaelson Jatobá conferiu e aceitou o resultado. Dessa sessão ficou salvo
+> o log do script de validação da `g2-pc3-vm2`
+> ([`validacao/validacao-g2-pc3-vm2.txt`](validacao/validacao-g2-pc3-vm2.txt), 64 de 64
+> verificações); os demais registros (logs das outras VMs e capturas) não foram salvos.
 
 ## Estrutura do repositório
 

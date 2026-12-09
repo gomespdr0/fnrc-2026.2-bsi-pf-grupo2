@@ -32,7 +32,7 @@ nessa partição → volumes lógicos `ubuntu-lv` (29 GB, `/`) e `swap-lv` (rest
 
 ## 3. Instalação
 
-- Usuário administrador: `administrador` (senha padrão do laboratório).
+- Usuário administrador: `administrador`, senha `adminifal` (padrão do laboratório).
 - **Install OpenSSH Server** marcado; nenhum snap adicional.
 - Na tela **Novo** do VirtualBox, marcar **Pular instalação desassistida** (ou montar a
   ISO depois em Configurações → Armazenamento). Sem isso, o VirtualBox instala sozinho,
@@ -190,10 +190,15 @@ Cada integrante confere o hash depois de copiar o arquivo (no Windows:
 
 ### 6.2 Importação e clones nos PCs
 
-> Pendente: cada integrante descreve aqui a importação do `.ova` e o clone vinculado
-> no seu PC, com os prints do VirtualBox (`imagens/pcY_virtualbox.png`).
+Cada integrante importou o `ubuntu-base.ova` no seu PC, criou a segunda VM por clone
+vinculado e nomeou as duas conforme o planejamento.
 
-- [ ] PC1 — Caio Vinícius
-- [ ] PC2 — Marcos Antonio
-- [ ] PC3 — Pedro Gomes
-- [ ] PC4 — Wagner Leandro
+> **Validação em sala.** A importação, os clones e as 8 VMs em funcionamento foram
+> demonstrados no laboratório, na entrega do projeto em sala, e o professor Alaelson
+> Jatobá conferiu e aceitou o resultado. As capturas do VirtualBox de cada PC não
+> foram salvas.
+
+- [x] PC1 — Caio Vinícius: `g2-pc1-vm1` e `g2-pc1-vm2`
+- [x] PC2 — Marcos Antonio: `g2-pc2-vm1` e `g2-pc2-vm2`
+- [x] PC3 — Pedro Gomes: `g2-pc3-vm1` e `g2-pc3-vm2`
+- [x] PC4 — Wagner Leandro: `g2-pc4-vm1` e `g2-pc4-vm2`

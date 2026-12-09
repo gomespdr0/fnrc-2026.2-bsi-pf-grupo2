@@ -12,12 +12,18 @@ Planejamento de endereçamento, nomes, usuários e topologia da rede do **Grupo 
 | Aluno 3 | Pedro Gomes | `pedro.gomes` |
 | Aluno 4 | Wagner Leandro | `wagner.leandro` |
 
+Os nomes de usuário seguem a lista oficial da turma: `caio.vinicius`,
+`marcos.antonio`, `pedro.gomes` e `wagner.leandro`.
+
+Senhas: `administrador` com `adminifal`; os 4 integrantes com `senha123`.
+
 Regras: formato `nome.sobrenome`, em minúsculas, sem acentos nem espaços; diretório
 `/home/<usuário>` e shell `/bin/bash`; o mesmo conjunto de usuários, mais o
 `administrador`, nas 8 VMs.
 
 ## 2. Sub-rede
 
+A turma usa a faixa `192.168.26.0/24`, dividida em sub-redes `/28` (uma por grupo).
 O Grupo 2 usa `192.168.26.(16 × 2)/28`, ou seja, `192.168.26.32/28`.
 
 - Máscara `/28` = `255.255.255.240`: 28 bits de rede e 4 bits de host.
